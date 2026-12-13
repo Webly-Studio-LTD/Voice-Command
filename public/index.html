@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Voice Command</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">Voice Command <a class="link" href="/dashboard">fleet dashboard</a></div>
+    <div id="conn" class="conn">connecting…</div>
+  </header>
+
+  <main>
+    <section class="voice">
+      <button id="orb" class="orb" aria-label="Toggle microphone">
+        <span class="orb-core"></span>
+      </button>
+      <div id="state" class="state">Click to start listening</div>
+      <div id="interim" class="interim"></div>
+      <form id="typeForm" class="type">
+        <input id="typeInput" placeholder="…or type a command and press Enter" autocomplete="off" />
+      </form>
+      <div class="hints">
+        <kbd>M</kbd> mute · <kbd>Esc</kbd> stop talking
+      </div>
+      <div id="confirmations" class="confirmations"></div>
+    </section>
+
+    <section class="sessions">
+      <h2>Sessions <span id="sessionCount" class="count"></span></h2>
+      <div id="sessionList" class="session-list">
+        <p class="empty">No sessions yet. Try “start a session on Orchard to run the tests”.</p>
+      </div>
+    </section>
+
+    <section class="log">
+      <h2>Log <button id="clearFilter" class="link hidden">show all</button></h2>
+      <div id="logList" class="log-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

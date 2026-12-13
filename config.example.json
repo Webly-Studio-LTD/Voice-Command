@@ -1,0 +1,42 @@
+{
+  "port": 4317,
+  "orchestratorModel": "claude-haiku-5-5",
+  "workerModel": null,
+  "voice": {
+    "tts": "browser",
+    "browserVoice": "Daniel",
+    "elevenlabsVoiceId": "JBFqnCBsd6RMkjVDRZzb",
+    "openaiVoice": "alloy"
+  },
+  "research": {
+    "playwright": false
+  },
+  "confirmationTimeoutSec": 300,
+  "vaultPath": "~/Vault",
+  "vaultExclude": ["Private"],
+  "projects": [
+    {
+      "name": "Orchard",
+      "path": "~/code/orchard",
+      "aliases": ["orchid", "orchard app"],
+      "vault": "Projects/Orchard/Orchard.md"
+    },
+    {
+      "name": "Tide Tracker",
+      "path": "~/code/tide-tracker",
+      "aliases": ["TT", "tides"],
+      "vault": "Projects/Tide Tracker/Tide Tracker.md"
+    },
+    {
+      "name": "Lantern",
+      "path": "~/code/lantern",
+      "aliases": ["lanterns"]
+    },
+    {
+      "name": "Website",
+      "path": "~/code/website",
+      "aliases": ["site", "web site"],
+      "vault": "Marketing/Website.md"
+    }
+  ]
+}

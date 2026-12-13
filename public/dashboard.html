@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Claude Fleet</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body class="dash">
+  <header>
+    <div class="brand">Claude Fleet <a class="link" href="/">voice log</a></div>
+    <nav class="tabs" id="tabs">
+      <button data-tab="projects">Projects</button>
+      <button data-tab="sessions">Sessions</button>
+    </nav>
+    <div class="summary" id="summary"></div>
+    <div class="filters" id="filters">
+      <button data-f="all" class="on">All</button>
+      <button data-f="busy">Busy</button>
+      <button data-f="terminal">Terminal</button>
+      <button data-f="voice">Voice</button>
+    </div>
+    <div id="conn" class="conn">connecting…</div>
+  </header>
+  <main class="board" id="board"></main>
+  <main class="fleet" id="fleet"></main>
+  <script src="dashboard.js"></script>
+  <script src="projects.js"></script>
+</body>
+</html>
